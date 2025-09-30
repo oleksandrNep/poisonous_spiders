@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Анімація — Павук за курсором</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Rubik:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page--gallery">
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="logo-link">
+      <div class="logo-box">
+        <img src="images/logo.png" alt="Логотип Отруйні павуки України" class="logo-img">
+      </div>
+    </a>
+    <span class="site-title">Отруйні павуки України</span>
+
+    <button class="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav">
+      <a class="nav__link" href="index.html">Головна</a>
+      <a class="nav__link" href="spiders.html">Павуки у природі</a>
+      <a class="nav__link" href="swarm.html">Зграя павуків</a>
+      <a class="nav__link active" href="animation.html">Анімація</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-content">
+  <div class="container">
+    <h2 class="section-title">Павук, що слідує за курсором</h2>
+    <p class="section-sub">Павук плавно слідує за курсором, дивиться на нього і з’являється поруч.</p>
+  </div>
+  <img id="followSpider" src="images/spider_cursor.png" alt="Павук" draggable="false" class="spider--follow">
+</main>
+
+<script src="js/main.js"></script>
+<script src="js/spider.js"></script>
+</body>
+</html>
